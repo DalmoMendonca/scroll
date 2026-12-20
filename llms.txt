@@ -1,0 +1,32 @@
+# The Scroll — A Journey Through the Hebrew Bible
+
+Travel through the 24 books of the Tanakh in an immersive 3D biblical journey.
+
+- [Application](https://scroll.dalmo.ai/)
+- [Project collection](https://dalmo.ai/projects/)
+
+- [Tanakh book and scene directory](https://scroll.dalmo.ai/reference/)
+- [Genesis](https://scroll.dalmo.ai/reference/genesis/): First light over the deep
+- [Exodus](https://scroll.dalmo.ai/reference/exodus/): The sea opens; the mountain burns
+- [Leviticus](https://scroll.dalmo.ai/reference/leviticus/): The fire that never goes out
+- [Numbers](https://scroll.dalmo.ai/reference/numbers/): Forty years of dust and cloud
+- [Deuteronomy](https://scroll.dalmo.ai/reference/deuteronomy/): Last words within sight of the land
+- [Joshua](https://scroll.dalmo.ai/reference/joshua/): The waters stand; the walls fall
+- [Judges](https://scroll.dalmo.ai/reference/judges/): No king — the watchfires gutter and flare
+- [Samuel](https://scroll.dalmo.ai/reference/samuel/): A lamp, a sling, an endless throne
+- [Kings](https://scroll.dalmo.ai/reference/kings/): The house is built; the house burns
+- [Isaiah](https://scroll.dalmo.ai/reference/isaiah/): Every valley lifted, every cedar bowed
+- [Jeremiah](https://scroll.dalmo.ai/reference/jeremiah/): Fire in the bones, clay on the wheel
+- [Ezekiel](https://scroll.dalmo.ai/reference/ezekiel/): By the rivers of exile, heaven opens
+- [The Twelve](https://scroll.dalmo.ai/reference/the-twelve/): Twelve voices, one storm, the returning rain
+- [Psalms](https://scroll.dalmo.ai/reference/psalms/): Every valley here has learned to sing
+- [Proverbs](https://scroll.dalmo.ai/reference/proverbs/): Two roads leave the same gate
+- [Job](https://scroll.dalmo.ai/reference/job/): Where were you when the stars sang
+- [Song of Songs](https://scroll.dalmo.ai/reference/song-of-songs/): The land itself falls in love
+- [Ruth](https://scroll.dalmo.ai/reference/ruth/): A stranger gleans in the house of bread
+- [Lamentations](https://scroll.dalmo.ai/reference/lamentations/): How lonely sits the city
+- [Ecclesiastes](https://scroll.dalmo.ai/reference/ecclesiastes/): A breath, and the wind turns round
+- [Esther](https://scroll.dalmo.ai/reference/esther/): The hidden name turns every lot
+- [Daniel](https://scroll.dalmo.ai/reference/daniel/): Night falls on Babylon; visions rise
+- [Ezra-Nehemiah](https://scroll.dalmo.ai/reference/ezra-nehemiah/): Stone by stone, the exiles come home
+- [Chronicles](https://scroll.dalmo.ai/reference/chronicles/): All the names, and an open door
